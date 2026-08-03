@@ -14,7 +14,7 @@
   "author": "gal16v8d",
   "license": "ISC",
   "dependencies": {
-    "artillery": "^2.0.32",
-    "artillery-plugin-expect": "^2.26.0"
+    "artillery": "^2.0.33",
+    "artillery-plugin-expect": "^2.27.0"
   }
 }
