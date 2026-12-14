@@ -20,6 +20,6 @@
 
 ## Gotchas
 
-- `.npmrc` has `engine-strict=true` and `min-release-age=7` — may block installs with Node versions outside `>=24.0.0 < 25.0.0`.
+- `.npmrc` has `engine-strict=true` and `min-release-age=7` — may block installs with Node versions outside `>=26.0.0 < 27.0.0`.
 - `package.json` `preinstall` sets `ignore-scripts true`, `postinstall` sets it back false. Do not override `ignore-scripts` manually during installs.
 - `test:local-dw1` script uses `-e local` flag; running `artillery run ./dw1/card.yml` without `-e` defaults to the last defined env or prompts for one.
